@@ -56,7 +56,7 @@ For the web browser (MetaGen Pro) to communicate securely with LM Studio, you **
 
 MetaGen Pro is a front-end only application. **Your images and generated data never leave your computer**. All communication happens locally between your web browser and your local LM Studio instance.
 
-## 👨‍💻 Developed By
 ---
 
+## 👨‍💻 Developed By
 **Azizul Haque Shaon**
