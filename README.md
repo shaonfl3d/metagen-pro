@@ -1,4 +1,4 @@
-#🚀 MetaGen Pro - Offline Auto Metadata Generator
+🚀 MetaGen Pro - Offline Auto Metadata Generator
 
 MetaGen Pro is a powerful, 100% offline, browser-based tool designed for stock photographers, digital artists, and prompt engineers. It automates the generation of highly detailed titles, keywords, and AI image prompts using local Large Language Models (LLMs) via LM Studio.
 
@@ -21,6 +21,9 @@ Not only does it generate metadata, but it also embeds the EXIF and XMP metadata
 🌍 Bilingual Support: Seamlessly toggle between English and Bengali interfaces.
 
 🎯 Custom Generation Rules: Fine-tune maximum title lengths, exact keyword counts, and include/exclude specific keywords dynamically.
+
+
+============================================
 
 🛠️ Prerequisites & Setup Guide
 
