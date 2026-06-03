@@ -4,7 +4,7 @@ MetaGen Pro is a powerful, 100% offline, browser-based tool designed for stock p
 
 Not only does it generate metadata, but it also embeds the EXIF and XMP metadata directly into your JPEG images—making them instantly ready for platforms like Adobe Stock, Shutterstock, Lightroom, and Windows File Explorer.
 
-✨ Key Features
+🌟 Features
 
 🧠 Local AI Processing: Connects to any local Vision Model via LM Studio. 100% private, no cloud uploads required.
 
@@ -21,9 +21,6 @@ Not only does it generate metadata, but it also embeds the EXIF and XMP metadata
 🌍 Bilingual Support: Seamlessly toggle between English and Bengali interfaces.
 
 🎯 Custom Generation Rules: Fine-tune maximum title lengths, exact keyword counts, and include/exclude specific keywords dynamically.
-
-
-============================================
 
 🛠️ Prerequisites & Setup Guide
 
