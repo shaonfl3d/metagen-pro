@@ -4,6 +4,9 @@
 
 Not only does it generate metadata, but it also **embeds the EXIF and XMP metadata directly into your JPEG images**—making them instantly ready for drag-and-drop uploads to platforms like Adobe Stock, Shutterstock, Lightroom, and even recognizable by Windows File Explorer properties.
 
+<img width="1254" height="748" alt="image" src="https://github.com/user-attachments/assets/a23dcaad-3856-4753-8632-d96ffade64b9" />
+
+
 ## 🌟 Features
 ---
 
